@@ -6,6 +6,12 @@ The extension makes it easy to bring your existing DBGL game library into Playni
 
 You can choose any of your added emulators to import with, so if you have several different version of DOSBox/DOSBox-X etc, that is no problem
 
+## Install
+
+This will be available directly in Playnite later, but for now you can install by dropping the folder in the provided .zip into:
+
+%APPDATA%\Playnite\Extensions
+
 
 ![DBGL logo](Resources/icon.png)
 
