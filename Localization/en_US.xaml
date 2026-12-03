@@ -1,0 +1,17 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="LOCDBGLLibrarySettingsDbglDirectory">DBGL installation directory</sys:String>
+    <sys:String x:Key="LOCDBGLLibrarySettingsBrowse">Browse...</sys:String>
+    <sys:String x:Key="LOCDBGLLibrarySettingsDefaultEmulator">Default emulator</sys:String>
+    <sys:String x:Key="LOCDBGLLibrarySettingsEmulatorProfile">Emulator profile</sys:String>
+    <sys:String x:Key="LOCDBGLLibrarySettingsProfileNote">The selected emulator profile must accept a DOSBox .conf file as its image path.</sys:String>
+    <sys:String x:Key="LOCDBGLLibrarySettingsBrowseDialog">Select DBGL installation directory</sys:String>
+    <sys:String x:Key="LOCDBGLLibraryErrorSelectDbglDirectory">Please select your DBGL directory.</sys:String>
+    <sys:String x:Key="LOCDBGLLibraryErrorDatabaseNotFound">Could not find db\database.script in the DBGL directory.</sys:String>
+    <sys:String x:Key="LOCDBGLLibraryErrorSelectEmulator">Please select a Playnite emulator.</sys:String>
+    <sys:String x:Key="LOCDBGLLibraryErrorSelectProfile">Please select an emulator profile.</sys:String>
+    <sys:String x:Key="LOCDBGLLibraryPlayAction">Play</sys:String>
+
+</ResourceDictionary>

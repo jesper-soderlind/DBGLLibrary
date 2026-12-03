@@ -1,0 +1,7 @@
+﻿Id: DBGLLibrary_Playnite
+Name: DBGL Library Importer
+Author: Jesper Söderlind
+Version: 1.0
+Module: DBGLLibrary.dll
+Type: GameLibrary
+Icon: Resources\icon.png
