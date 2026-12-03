@@ -2,9 +2,7 @@
 
 A library extension for [Playnite](https://github.com/JosefNemec/Playnite/) that allows you to import your DOS game collection from [DBGL](https://dbgl.org) (DOSBox Game Launcher).
 
-The extension makes it easy to bring your existing DBGL game library into Playnite without having to manually add each game.
-
-You can choose any of your added emulators to import with, so if you have several different version of DOSBox/DOSBox-X etc, that is no problem
+You can choose any of your added emulators to import with, so if you have several different version of DOSBox/DOSBox-X etc, that is no problem :)
 
 ## Install
 
